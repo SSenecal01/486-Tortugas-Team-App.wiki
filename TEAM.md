@@ -4,7 +4,7 @@ I am an IT major taking a concentration in cybersecurity. Like Rob, I am also wo
 
 
 # [Jacob Fielder](https://github.com/jacobfielder)
-<2 line bio><br>
+I am a Computer Information Systems major with a minor in Cybersecurity. I have a deep passion for technology and enjoy learning about different technological disciplines. I am currently working towards getting my CompTIA Security+ certification. My ENNEAGRAM is type 1: The Reformer. For my career, I would like to work as a SOC Analyst and maybe even a Cloud Engineer. I want to start out with a job in IT or Networking to make sure I have a solid understanding of the fundamentals.    
 <ENNEAGRAM test opportunities and challenges, additional interpretations, other types(MBTI, learning style)><br>
 <Major and career trajectory>
 
