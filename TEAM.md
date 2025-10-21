@@ -3,7 +3,7 @@
 <ENNEAGRAM test opportunities and challenges, additional interpretations, other types(MBTI, learning style)><br>
 <Major and career trajectory>
 
-## [Jacob Fielder](github profile link)
+## [Jacob Fielder](https://github.com/jacobfielder)
 <2 line bio><br>
 <ENNEAGRAM test opportunities and challenges, additional interpretations, other types(MBTI, learning style)><br>
 <Major and career trajectory>
