@@ -2,4 +2,4 @@
 <br>
 Issue #1: 10/20/2025 Team Proposal Meeting
 <br>
-## Meetings as an issue
+# Meetings as an issue
