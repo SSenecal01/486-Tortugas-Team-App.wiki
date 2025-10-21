@@ -15,5 +15,6 @@ I am an IT major, maybe down the line ill get my masters. I hope to be in Inform
 
 # [Hayden Duran](https://github.com/MichaelHaydenDuran)
 <2 line bio><br>
+I am Computer Information Systems Student who is looking to enter the field of IT Networking and System Administration. I have previous IT and project management experience from my previous internships at a research and development firm. My ENNEAGRAM personality type is a 4w5 (The Artist, the Dreamer). I am always looking to see things in a different light. I am encouraged to collaborate and share with my team to create something innovative. i have the potential to be stubborn and closed minded if I am convinced that something should be a certain way. My other personality type is INTP.In the future I hope to pursue a career in the IT field, most likely in the subfields of networking and cybersecurity.
 <ENNEAGRAM test opportunities and challenges, additional interpretations, other types(MBTI, learning style)><br>
 <Major and career trajectory>
