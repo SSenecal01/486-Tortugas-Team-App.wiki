@@ -1,5 +1,5 @@
 # [Samuel Senecal](https://github.com/SSenecal01)
-<2 line bio><br>
+<br>
 I am an IT major taking a concentration in cybersecurity. Like Rob, I am also working part-time with the Alabama National Guard in the Army component. It is my goal to eventually become a Cybersecurity Technician and from there move into a CSO position. My enneagram type is Type 9: The Peacemaker, which means I am easygoing and constantly trying to keep the peace within groups of people.<br>
 
 
