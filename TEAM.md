@@ -2,11 +2,8 @@
 <br>
 I am an IT major taking a concentration in cybersecurity. Like Rob, I am also working part-time with the Alabama National Guard in the Army component. It is my goal to eventually become a Cybersecurity Technician and from there move into a CSO position. My enneagram type is Type 9: The Peacemaker, which means I am easygoing and constantly trying to keep the peace within groups of people.<br>
 
-
 # [Jacob Fielder](https://github.com/jacobfielder)
 I am a Computer Information Systems major with a minor in Cybersecurity. I have a deep passion for technology and enjoy learning about different technological disciplines. I am currently working towards getting my CompTIA Security+ certification. My ENNEAGRAM is type 1: The Reformer. For my career, I would like to work as a SOC Analyst and maybe even a Cloud Engineer. I want to start out with a job in IT or Networking to make sure I have a solid understanding of the fundamentals.    
-<ENNEAGRAM test opportunities and challenges, additional interpretations, other types(MBTI, learning style)><br>
-<Major and career trajectory>
 
 # [Robert Martin](https://github.com/RobMartin04)
 I am a full-stack developer in training. I work part-time with the Air National Guard and I am soon to become a Software Technician. Outside of school and work I am studying to be a Cyber Security Analyst by earning my CySA+ certificate. <br>
