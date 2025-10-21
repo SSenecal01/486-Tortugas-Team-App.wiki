@@ -1,3 +1,7 @@
-## Product Idea
-This product is a field service management system (FMS) for HVAC
-### Links to issues (7 related screenshots)
+Our team is developing a full-stack web application designed as a Field Service Management System (FSM) specifically for the HVAC industry. The product aims to improve internal communication, task management, and operational efficiency for organizations with field technicians. While the primary focus is on a singular product, the system includes multiple interconnected modules that serve different user roles and business needs.
+
+The FSM targets three main user types: admins, dispatchers, and field technicians. Admins have oversight of all jobs and users, allowing them to assign work, monitor progress, and generate performance reports. Dispatchers act as intermediaries, entering new job requests, managing schedules, and communicating updates to field technicians. Field technicians access their assigned jobs, update status, and provide feedback from the field. By streamlining these interactions, the system reduces delays, miscommunication, and administrative overhead, helping organizations operate more efficiently and provide better service to their customers.
+
+To guide development, the team has compiled at least seven key references, including screenshots of similar applications, user interface examples, and both good and bad design patterns. These references inform both the functionality and usability of our FSM, ensuring we implement best practices while avoiding common pitfalls. GitHub repo: https://github.com/MichaelHaydenDuran/CIS-330-Group-Project Screenshots include examples of job assignment interfaces, field technician dashboards, scheduling tools, and admin reporting views.
+
+This product seeks to provide a robust yet user-friendly platform that connects dispatchers and field technicians in real time, improving communication, reducing errors, and helping HVAC organizations optimize their day-to-day operations.
